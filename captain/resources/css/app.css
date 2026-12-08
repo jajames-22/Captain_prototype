@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-captain-950: #261059;
+    --color-captain-900: #3B1E77;
+    --color-captain-800: #43189E;
+    --color-captain-700: #5B21B6;
+    --color-captain-600: #6D28D9;
+    --color-captain-500: #7C3AED;
+    --color-captain-400: #9F85DF;
+    --color-captain-200: #DDD6FE;
+    --color-captain-100: #EDE9FE;
+    --color-captain-50: #F5F3FF;
+}
+
+/* Auth geometric lavender pattern inspired by UI Sample 1 */
+.captain-auth-bg {
+    background-color: #f6f2ff;
+    background-image:
+        radial-gradient(circle at 18% 20%, rgba(167, 139, 250, 0.24) 0%, transparent 48%),
+        radial-gradient(circle at 85% 18%, rgba(139, 92, 246, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 80% 82%, rgba(167, 139, 250, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 15% 85%, rgba(196, 181, 253, 0.28) 0%, transparent 45%);
+}
+
+/* Paper Sheet rich editor styling */
+.captain-sheet-content {
+    min-height: 460px;
+    line-height: 1.75;
+    color: #111827;
+}
+.captain-sheet-content:focus {
+    outline: none;
+}
+.captain-sheet-content p {
+    margin-bottom: 0.85rem;
+}
+.captain-sheet-content h1,
+.captain-sheet-content h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+.captain-sheet-content h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #374151;
+    margin-top: 1rem;
+    margin-bottom: 0.4rem;
+}
+.captain-sheet-content ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 0.85rem;
+}
+.captain-sheet-content ol {
+    list-style-type: decimal;
+    padding-left: 1.5rem;
+    margin-bottom: 0.85rem;
+}
+.captain-sheet-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.875rem;
+}
+.captain-sheet-content table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: 600;
+    font-style: italic;
+    color: #374151;
+    margin-bottom: 0.35rem;
+}
+.captain-sheet-content th,
+.captain-sheet-content td {
+    border: 1px solid #cbd5e1;
+    padding: 0.45rem 0.65rem;
+    text-align: left;
+}
+.captain-sheet-content th {
+    background-color: #f5f3ff;
+    font-weight: 600;
+    color: #3b1e77;
+}
+.captain-sheet-content figure {
+    margin: 1.15rem auto;
+    padding: 0.75rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    background: #fafafa;
+    text-align: center;
+}
+.captain-sheet-content figure img {
+    max-height: 280px;
+    margin: 0 auto 0.5rem auto;
+    border-radius: 0.375rem;
+}
+.captain-sheet-content figcaption {
+    font-size: 0.8125rem;
+    font-style: italic;
+    color: #4b5563;
+}
